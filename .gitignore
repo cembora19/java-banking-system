@@ -1,0 +1,6 @@
+target/
+lib/*.jar
+.idea/
+.vscode/
+.env
+*.iml
